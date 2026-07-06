@@ -295,6 +295,64 @@ footer {
     letter-spacing: 1px;
 }
 
+/* BOOT */
+#boot {
+    position: fixed;
+    inset: 0;
+    background: var(--bg);
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.6s ease;
+}
+
+#boot-texto {
+    font-size: 1rem;
+    color: var(--accent);
+    letter-spacing: 1px;
+    line-height: 2;
+}
+
+/* FADE IN NAS SEÇÕES */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visivel {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HOVER NOS CARDS*/
+.projeto-img {
+    position: relative;
+}
+
+.projeto-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(201, 168, 76, 0.15);
+    border: 1px solid var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.projeto-overlay span {
+    color: var(--accent);
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+}
+
+.projeto-img:hover .projeto-overlay {
+    opacity: 1;
+}
+
 /* RESPONSIVO */
 @media (max-width: 768px) {
     header nav {
@@ -321,3 +379,4 @@ footer {
         gap: 20px;
     }
 }
+
