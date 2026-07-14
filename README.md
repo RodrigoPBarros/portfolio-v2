@@ -1,40 +1,44 @@
-# Rodrigo Barros — Portfólio
+# Rodrigo Barros — Portfólio 💼
 
-Portfólio pessoal desenvolvido do zero com HTML, CSS e JavaScript puro.
+Portfólio pessoal desenvolvido do zero, projetado para apresentar minhas principais criações, experimentos de design e habilidades no desenvolvimento front-end.
 
-## ✦ Acesse
+> 🌐 **Acesse o portfólio ao vivo:** [rodrigopbarros.github.io/portfolio-v2/](https://rodrigopbarros.github.io/portfolio-v2/)
 
-[rodrigopbarros.github.io/Portfolio](https://rodrigopbarros.github.io/portfolio-v2/)
+---
 
-## ✦ Sobre o projeto
+### 🎨 Sobre o Projeto
 
-Construído com foco em identidade visual própria e atenção aos detalhes. Sem frameworks, sem templates — cada linha escrita à mão.
+O portfólio foi construído com foco total em identidade visual própria e atenção milimétrica aos detalhes. Sem frameworks ou templates prontos — cada linha de código foi pensada e desenvolvida manualmente para garantir uma experiência rápida e fluida.
 
-**Destaques:**
-- Boot screen animada ao carregar a página
-- Efeito de digitação no hero
-- Fade in nas seções ao rolar
-- Hover interativo nos cards de projeto
-- Nav com active link dinâmico via scroll
-- Layout responsivo
+#### ✨ Destaques Técnicos:
+* **Boot screen animada:** Uma tela de carregamento estilizada ao iniciar a página.
+* **Efeito de digitação (Typewriter):** Animação interativa no hero inicial com JavaScript.
+* **Scroll Animado (Fade-In):** Transições suaves nas seções ao rolar a página utilizando a API *Intersection Observer*.
+* **Menu de Navegação Ativo:** Indicador dinâmico na nav bar que acompanha a seção atual do scroll.
+* **Layout 100% Responsivo:** Adaptado perfeitamente para dispositivos móveis, tablets e desktops.
 
-## ✦ Tecnologias
+---
 
-- HTML5 semântico
-- CSS3 (variáveis, animações, Intersection Observer)
-- JavaScript vanilla
-- Fonte: JetBrains Mono (Google Fonts)
+### 🛠️ Tecnologias Utilizadas
 
-## ✦ Projetos em destaque
+* **HTML5** (Estruturação semântica)
+* **CSS3** (Variáveis nativas, animações customizadas e layouts flexíveis)
+* **JavaScript** (Manipulação de DOM e lógica de animações de scroll)
+* **Tipografia:** JetBrains Mono via Google Fonts
 
-| Projeto | Tecnologias | Link |
-|---|---|---|
-| Persona 4 Golden LP | HTML / CSS / JS | [ver](https://rodrigopbarros.github.io/persona4G-landing-page/) |
-| God of War LP | HTML / CSS / JS | [ver](https://rodrigopbarros.github.io/god-of-war-LP/) |
-| Weather Dashboard | HTML / CSS / JS / API | [ver](https://rodrigopbarros.github.io/Weather-Dash/) |
+---
 
-## ✦ Autor
+### 📁 Projetos em Destaque no Portfólio
 
-**Rodrigo P. Barros** — estudante de Ciência da Computação e desenvolvedor front-end autodidata.
+| Projeto | Descrição | Tecnologias | Link |
+| :--- | :--- | :--- | :--- |
+| **Persona 4 Golden LP** | Fan page com filtro CRT nostálgico e lightbox temático. | `HTML` `CSS` `JS` | [Acessar](https://rodrigopbarros.github.io/persona4g-landing-page/) |
+| **God of War LP** | Landing page com visual dark imersivo e transições suaves. | `HTML` `CSS` `JS` | [Acessar](https://rodrigopbarros.github.io/god-of-war-lp/) |
+| **Weather Dashboard** | Dashboard de clima em tempo real com consumo de API e geolocalização. | `HTML` `CSS` `JS` `API` | [Acessar](https://rodrigopbarros.github.io/Weather-Dash/) |
 
-[GitHub](https://github.com/RodrigoPBarros)
+---
+
+### 👤 Autor
+
+* **Rodrigo Barros** — Desenvolvedor Front-end em constante aprendizado.
+* **GitHub:** [@RodrigoPBarros](https://github.com/RodrigoPBarros)
