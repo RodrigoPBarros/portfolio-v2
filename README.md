@@ -4,7 +4,7 @@ Portfólio pessoal desenvolvido do zero com HTML, CSS e JavaScript puro.
 
 ## ✦ Acesse
 
-[rodrigopbarros.github.io/Portfolio](https://rodrigopbarros.github.io/Portfolio/)
+[rodrigopbarros.github.io/Portfolio](https://rodrigopbarros.github.io/portfolio-v2/)
 
 ## ✦ Sobre o projeto
 
