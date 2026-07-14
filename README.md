@@ -32,8 +32,8 @@ O portfólio foi construído com foco total em identidade visual própria e aten
 
 | Projeto | Descrição | Tecnologias | Link |
 | :--- | :--- | :--- | :--- |
-| **Persona 4 Golden LP** | Fan page com filtro CRT nostálgico e lightbox temático. | `HTML` `CSS` `JS` | [Acessar](https://rodrigopbarros.github.io/persona4g-landing-page/) |
-| **God of War LP** | Landing page com visual dark imersivo e transições suaves. | `HTML` `CSS` `JS` | [Acessar](https://rodrigopbarros.github.io/god-of-war-lp/) |
+| **Persona 4 Golden LP** | Fan page com filtro CRT nostálgico e lightbox temático. | `HTML` `CSS` `JS` | [Acessar](https://rodrigopbarros.github.io/persona4G-landing-page/) |
+| **God of War LP** | Landing page com visual dark imersivo e transições suaves. | `HTML` `CSS` `JS` | [Acessar](https://rodrigopbarros.github.io/god-of-war-LP/) |
 | **Weather Dashboard** | Dashboard de clima em tempo real com consumo de API e geolocalização. | `HTML` `CSS` `JS` `API` | [Acessar](https://rodrigopbarros.github.io/Weather-Dash/) |
 
 ---
